@@ -17,7 +17,7 @@ print(access_key)
 # COMMAND ----------
 
 # Set Spark configuration for Azure Data Lake Storage Gen2 access using Access Key with Core
-# spark.conf.set("fs.azure.account.key.coursepracticedl.dfs.core.windows.net","DUMMY_ACCESS_KEY==")
+# spark.conf.set("fs.azure.account.key.coursepracticedl.dfs.core.windows.net","DUMMY_ACCESS_KEY")
 # spark.conf.get("fs.azure.account.key.coursepracticedl.dfs.core.windows.net")
 # dbutils.fs.ls("abfss://demo@coursepracticedl.dfs.core.windows.net")
 # display(dbutils.fs.ls("abfss://demo@coursepracticedl.dfs.core.windows.net"))
